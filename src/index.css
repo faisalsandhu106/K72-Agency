@@ -1,0 +1,84 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+    font-family: font1;
+    src: url(../public/fonts/Lausanne-300.woff2);
+}
+
+@font-face {
+    font-family: font2;
+    src: url(../public/fonts/Lausanne-500.woff2);
+}
+
+::selection {
+    color: black;
+    background-color: #D3FD50;
+}
+
+::-webkit-scrollbar{
+    width: 0px;
+}
+
+::-webkit-scrollbar-track{
+    background-color: transparent;
+}
+
+::-webkit-scrollbar-thumb{
+    background-color: #A9B0B5;
+}
+
+.setIsPic{
+    display: none;
+    transition: 0.4s all ease-in-out;
+}
+
+.isPic:hover .setIsPic{
+    display: inline-block;
+    transition: 0.4s all ease-in-out;
+}
+
+/*----------------------Marquee Effect------------------------ */
+#marqueeAnimation {
+    animation: marquee 10s linear infinite;
+}
+
+@keyframes marquee {
+    0% {
+        transform: translateX(0%);
+    }
+
+    100% {
+        transform: translateX(-100%);
+    }
+}
+
+.marqueeAnimatonleft {
+    animation: marqueeAnimatonleft 15s linear infinite ;
+}
+
+@keyframes marqueeAnimatonleft {
+    0% {
+        transform: translateX(100%);
+    }
+
+    100% {
+        transform: translateX(-110%);
+    }
+}
+
+.marqueeAnimationRight {
+    animation: marqueeAnimationRight 15s linear infinite;
+    animation-delay: 0.5s;
+}
+
+@keyframes marqueeAnimationRight {
+    0% {
+        transform: translateX(-80%);
+    }
+
+    100% {
+        transform: translateX(100%);
+    }
+}
